@@ -2,6 +2,7 @@
 - [TP1 : SSH](TP1_SSH/Rapport_TP1_protocole_SSH_Reseaux.pdf)
 - [TP2 : VNC et noVNC](TP2_VNC_noVNC/Rapport_TP_VNC_noVNC.pdf)
 - [TP3 : RDP](TP3_RDP/Rapport_TP_RDP.pdf)
+- [TP4 : DHCP (Kea)](TP4_DHCP/Rapport_TP_DHCP_kea.pdf)
 
 ---
 
