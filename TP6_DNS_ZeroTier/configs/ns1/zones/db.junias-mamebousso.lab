@@ -1,0 +1,22 @@
+$TTL 86400
+@   IN  SOA ns1.junias-mamebousso.lab. admin.junias-mamebousso.lab. (
+        2026121602  ; Serial
+        3600        ; Refresh
+        900         ; Retry
+        604800      ; Expire
+        86400 )     ; Negative cache TTL
+
+@       IN  NS    ns1.junias-mamebousso.lab.
+@       IN  NS    ns2.junias-mamebousso.lab.
+@       IN  MX 10 srv-web.junias-mamebousso.lab.
+@       IN  TXT   "TP DNS - Junias et MameBousso"
+
+ns1     IN  A     192.168.10.10
+ns2     IN  A     192.168.10.11
+dhcp    IN  A     192.168.10.5
+srv-web IN  A     192.168.10.20
+
+ssh     IN  CNAME srv-web
+novnc   IN  CNAME srv-web
+
+test    IN  A     192.168.10.99
